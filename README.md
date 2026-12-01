@@ -8,4 +8,4 @@
 
 🤔 Mais amo funk
 
-💬 Prefiro escrever tudo apreviado
+💬 Prefiro escrever tudo abreviado
